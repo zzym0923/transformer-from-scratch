@@ -1,0 +1,86 @@
+# 模型文件和检查点 - 这些是主要的大文件
+checkpoints/
+*.pth
+*.pt
+*.bin
+*.h5
+*.joblib
+*.model
+*.onnx
+
+# Java 工具文件
+*.jar
+
+# 训练过程中的临时文件
+runs/
+logs/
+*.log
+*.csv
+
+# 数据集和缓存
+data/
+dataset/
+*.csv
+*.json
+*.jsonl
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.feather
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox
+.coverage
+.coverage.*
+.cache
+nosettests.xml
+coverage.xml
+*.cover
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 编译文件
+build/
+dist/
+*.egg-info/
+*.egg
+
+# 测试文件
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# 其他
+output/
+results/
+experiments/

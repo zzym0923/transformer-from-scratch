@@ -1,0 +1,24 @@
+# 模型配置
+model_type: "transformer_lm"
+d_model: 128
+num_heads: 4
+num_layers: 2
+d_ff: 512
+dropout: 0.1
+max_seq_len: 256
+
+# 训练配置
+batch_size: 32
+num_epochs: 50
+learning_rate: 0.0003
+weight_decay: 0.01
+max_grad_norm: 1.0
+
+# 数据配置
+dataset_name: "tiny_shakespeare"
+vocab_size: 10000
+
+# 系统配置
+device: "cuda"
+use_amp: true
+seed: 42
